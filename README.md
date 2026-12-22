@@ -3,6 +3,8 @@
 A classic channel vocoder (VST3, Windows) by Faderhaus. Your voice on the insert is the modulator; the carrier
 is the built-in synth (play notes or chords via MIDI) or any instrument routed to the sidechain input.
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z6C22C3YPM)
+
 - **Carrier:** Synth (Saw, Square, Noise, Supersaw with detune, octave, 8 voices) or Sidechain. Noise runs without MIDI (whisper).
 - **Filter bank:** 8-40 bands, log/mel/linear spacing, low/high range, band width, formant shift (±12 st).
 - **Envelope & output:** attack, release, sibilance (lets S/T through and adds noise to the carrier), stereo spread, mix, output.
